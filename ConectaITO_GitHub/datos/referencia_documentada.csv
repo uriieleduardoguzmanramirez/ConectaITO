@@ -1,0 +1,3 @@
+quadkey,anio,trimestre,tipo_red,descarga_mbps,subida_mbps,latencia_ms,pruebas,dispositivos,fuente
+0233103320312122,2026,1,fijo,113.262,96.258,11,115,33,Ookla / ArcGIS (transcripción del informe)
+0233103320312122,2026,1,movil,79.361,5.561,40,17,11,Ookla / ArcGIS (transcripción del informe)

@@ -1,0 +1,40 @@
+CONECTAITO 2.0 | Dashboard de apoyo a decisiones
+================================================
+1. Extrae el ZIP completo. No reemplaces ConectaITO_Dashboard_Real.
+2. Abre ConectaITO_2 en VS Code, o haz doble clic en INICIAR.bat.
+   El iniciador comprueba dependencias e instala las faltantes por Internet.
+   Alternativa en PowerShell:
+       py -m pip install -r requirements.txt
+       py -m streamlit run app.py
+3. Abre http://localhost:8501. Si el puerto está ocupado, detén la versión anterior con Ctrl+C.
+4. Datos: la aplicación busca el CSV original en datos/, en la carpeta hermana
+   ConectaITO_Dashboard_Real/datos y en la ruta D: observada en tu captura.
+   Si no lo encuentra, copia TODOS los archivos de datos/ de tu versión 1 a
+   datos/ de esta versión, sin eliminar referencia_documentada.csv.
+   También puedes seleccionar un CSV mediante el cargador de la interfaz.
+   El CSV de referencia incluido contiene las dos cifras documentadas en el informe,
+   NO los archivos originales, ni huellas comprobadas. Se identifica en pantalla.
+5. PostgreSQL: inicia el servicio y selecciona PostgreSQL en el menú de fuente.
+   Configura servidor localhost, puerto 5432 (si no lo cambiaste), base conectaito_db,
+   usuario y tu contraseña local. Pulsa Conectar / actualizar. No compartas la contraseña.
+   La consulta es de solo lectura y usa las tablas existentes de conectaito_dw.
+   Puedes guardar la configuración en .streamlit/secrets.toml copiando el ejemplo,
+   o usar la variable CONECTAITO_DSN. Nunca subas las credenciales a Git.
+6. Los seis módulos comparten filtros. Histórico no inventa trimestres; la variación
+   utiliza cuadrículas comunes en trimestres consecutivos. El mapa territorial funciona
+   sin mapas base externos; el mapa base opcional necesita Internet.
+7. Para comprobar datos: py validar_datos.py
+   Las pruebas automatizadas se ejecutan con py -m unittest discover -s tests -v
+8. Para nuevos datos: conserva el contrato CSV (ver datos/referencia_documentada.csv),
+   ejecuta tu ETL anterior y actualiza el modelo estrella. Si usas CSV, reemplaza solo
+   cuadriculas_ookla_validadas.csv y copia su reporte/JSON originales correspondientes.
+   Si usas SQL, presiona Conectar / actualizar después de la carga dimensional.
+   Esta versión NO descarga históricos ni carga nuevas filas en la base automáticamente;
+   esas tareas pertenecen a la etapa final y al ETL de tu proyecto original.
+9. Verifica en pgAdmin las consultas de sql/01_consultas_verificacion.sql.
+   No contienen CREATE, DROP, INSERT ni UPDATE. No modifican tu base.
+10. Alcance: indicadores agregados por cuadrícula, trimestre y tipo de red. No son
+    mediciones por departamento ni representan la red interna del Instituto.
+
+DOCUMENTACION: continuar sobre el Google Docs original; las mejoras se documentan
+como ejecutadas únicamente después de comprobarlas en tu computadora.
