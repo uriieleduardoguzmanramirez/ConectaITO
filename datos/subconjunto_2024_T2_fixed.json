@@ -1,0 +1,90 @@
+{
+  "url": "https://ookla-open-data.s3.us-west-2.amazonaws.com/parquet/performance/type=fixed/year=2024/quarter=2/2024-04-01_performance_fixed_tiles.parquet",
+  "fecha_consulta_utc": "2026-12-01T04:34:23.538033+00:00",
+  "quadkeys": [
+    "0233103320312031",
+    "0233103320312033",
+    "0233103320312120",
+    "0233103320312121",
+    "0233103320312122",
+    "0233103320312123",
+    "0233103320312211",
+    "0233103320312300",
+    "0233103320312301"
+  ],
+  "nota": "Subconjunto extraído del Parquet oficial, no archivo Parquet completo; métricas originales en kbps y ms.",
+  "filas": [
+    {
+      "quadkey": "0233103320312031",
+      "avg_d_kbps": 66680,
+      "avg_u_kbps": 28549,
+      "avg_lat_ms": 16,
+      "tests": 99,
+      "devices": 34
+    },
+    {
+      "quadkey": "0233103320312033",
+      "avg_d_kbps": 91223,
+      "avg_u_kbps": 46090,
+      "avg_lat_ms": 19,
+      "tests": 59,
+      "devices": 21
+    },
+    {
+      "quadkey": "0233103320312120",
+      "avg_d_kbps": 90598,
+      "avg_u_kbps": 72682,
+      "avg_lat_ms": 8,
+      "tests": 114,
+      "devices": 37
+    },
+    {
+      "quadkey": "0233103320312121",
+      "avg_d_kbps": 80399,
+      "avg_u_kbps": 62920,
+      "avg_lat_ms": 14,
+      "tests": 28,
+      "devices": 10
+    },
+    {
+      "quadkey": "0233103320312122",
+      "avg_d_kbps": 59570,
+      "avg_u_kbps": 28410,
+      "avg_lat_ms": 17,
+      "tests": 67,
+      "devices": 30
+    },
+    {
+      "quadkey": "0233103320312123",
+      "avg_d_kbps": 51703,
+      "avg_u_kbps": 33195,
+      "avg_lat_ms": 19,
+      "tests": 55,
+      "devices": 19
+    },
+    {
+      "quadkey": "0233103320312211",
+      "avg_d_kbps": 90168,
+      "avg_u_kbps": 66240,
+      "avg_lat_ms": 13,
+      "tests": 66,
+      "devices": 25
+    },
+    {
+      "quadkey": "0233103320312300",
+      "avg_d_kbps": 76984,
+      "avg_u_kbps": 68464,
+      "avg_lat_ms": 22,
+      "tests": 36,
+      "devices": 18
+    },
+    {
+      "quadkey": "0233103320312301",
+      "avg_d_kbps": 99249,
+      "avg_u_kbps": 87054,
+      "avg_lat_ms": 16,
+      "tests": 114,
+      "devices": 32
+    }
+  ]
+}

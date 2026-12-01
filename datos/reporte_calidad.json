@@ -1,0 +1,16 @@
+{
+  "fecha_utc": "2026-12-01T04:41:04.901235+00:00",
+  "recibidos": 151,
+  "aceptados": 151,
+  "rechazados": 0,
+  "duplicados": 0,
+  "conflictos": 0,
+  "archivos_error": 0,
+  "archivos_consultados": 18,
+  "cuadriculas": 9,
+  "periodos": 9,
+  "pruebas": 7024,
+  "maximo_teorico": 162,
+  "fuente": "Ookla Open Data / AWS S3",
+  "nota": "SHA-256 de subconjuntos extraídos, no de Parquet completos. Sin datos no equivale a velocidad cero."
+}

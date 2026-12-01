@@ -1,0 +1,82 @@
+{
+  "url": "https://ookla-open-data.s3.us-west-2.amazonaws.com/parquet/performance/type=mobile/year=2024/quarter=2/2024-04-01_performance_mobile_tiles.parquet",
+  "fecha_consulta_utc": "2026-12-01T04:34:58.475564+00:00",
+  "quadkeys": [
+    "0233103320312031",
+    "0233103320312033",
+    "0233103320312120",
+    "0233103320312121",
+    "0233103320312122",
+    "0233103320312123",
+    "0233103320312211",
+    "0233103320312300",
+    "0233103320312301"
+  ],
+  "nota": "Subconjunto extraído del Parquet oficial, no archivo Parquet completo; métricas originales en kbps y ms.",
+  "filas": [
+    {
+      "quadkey": "0233103320312031",
+      "avg_d_kbps": 17845,
+      "avg_u_kbps": 11111,
+      "avg_lat_ms": 29,
+      "tests": 5,
+      "devices": 5
+    },
+    {
+      "quadkey": "0233103320312033",
+      "avg_d_kbps": 9964,
+      "avg_u_kbps": 11909,
+      "avg_lat_ms": 22,
+      "tests": 10,
+      "devices": 8
+    },
+    {
+      "quadkey": "0233103320312120",
+      "avg_d_kbps": 114945,
+      "avg_u_kbps": 39497,
+      "avg_lat_ms": 25,
+      "tests": 11,
+      "devices": 6
+    },
+    {
+      "quadkey": "0233103320312122",
+      "avg_d_kbps": 11400,
+      "avg_u_kbps": 11420,
+      "avg_lat_ms": 50,
+      "tests": 25,
+      "devices": 17
+    },
+    {
+      "quadkey": "0233103320312123",
+      "avg_d_kbps": 31223,
+      "avg_u_kbps": 33337,
+      "avg_lat_ms": 33,
+      "tests": 5,
+      "devices": 5
+    },
+    {
+      "quadkey": "0233103320312211",
+      "avg_d_kbps": 13219,
+      "avg_u_kbps": 8109,
+      "avg_lat_ms": 22,
+      "tests": 6,
+      "devices": 5
+    },
+    {
+      "quadkey": "0233103320312300",
+      "avg_d_kbps": 14527,
+      "avg_u_kbps": 13704,
+      "avg_lat_ms": 41,
+      "tests": 17,
+      "devices": 6
+    },
+    {
+      "quadkey": "0233103320312301",
+      "avg_d_kbps": 28670,
+      "avg_u_kbps": 15074,
+      "avg_lat_ms": 32,
+      "tests": 6,
+      "devices": 4
+    }
+  ]
+}
